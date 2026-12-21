@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev" : "nodemon src/index.js",
+    "start" : "node src/index.js"
   },
   "repository": {
     "type": "git",
@@ -17,5 +19,14 @@
   "bugs": {
     "url": "https://github.com/winhtetlin121128/Lumen-Backend/issues"
   },
-  "homepage": "https://github.com/winhtetlin121128/Lumen-Backend#readme"
+  "homepage": "https://github.com/winhtetlin121128/Lumen-Backend#readme",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
