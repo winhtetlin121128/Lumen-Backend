@@ -1,9 +1,9 @@
-import express from 'express';
-import { createInquiry } from '../controllers/inquiryController';
+import { Router } from 'express';
+import { createInquiry, listInquiries } from '../controllers/inquiryController.js';
 
-const router = express.Router();
+const router = Router();
 
-router.post("/", createInquiry);
+router.get('/', listInquiries);
+router.post('/', createInquiry);
 
 export default router;
-
